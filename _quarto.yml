@@ -23,13 +23,13 @@ website:
   open-graph: true
   twitter-card:
     card-style: summary_large_image
-  favicon: images/web/branding/fox-mark.svg
+  favicon: images/web/branding/fox-favicon.png
   search:
     location: navbar
     type: overlay
     copy-button: true
   navbar:
-    logo: images/web/branding/fox-mark.svg
+    logo: images/web/branding/fox-favicon.png
     logo-alt: "The Fox Lab home"
     left:
       - text: "Research"
@@ -50,7 +50,11 @@ website:
       - text: "Bluesky"
         href: https://bsky.app/profile/foxandtheflu.bsky.app
   page-footer:
-    left: "The Fox Lab · Northern Arizona University · Flagstaff, Arizona"
+    left: |
+      <div class="footer-brand">
+        <a href="/" aria-label="The Fox Lab home"><img src="/images/web/branding/fox-lab-logo.png" alt="Fox Lab logo: an orange fox inside a virus silhouette" width="128" height="128" loading="lazy" decoding="async"></a>
+        <div><strong>The Fox Lab</strong><br>Northern Arizona University<br>Flagstaff, Arizona</div>
+      </div>
     right: "Built with Quarto."
 
 format:

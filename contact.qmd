@@ -4,6 +4,8 @@ description: "Contact The Fox Lab."
 image: images/web/general/algonquin-paddle.jpg
 ---
 
+::::: {.contact-intro}
+:::: {.contact-intro-copy}
 What would you like to predict—or understand—about infectious disease dynamics? We welcome questions and collaborations spanning epidemiological theory, forecasting, risk assessment, statistics, machine learning, and AI. Reach out about a research idea, a dataset, a public health challenge, or opportunities to join the lab.
 
 ::: {.feature-grid}
@@ -17,6 +19,12 @@ What would you like to predict—or understand—about infectious disease dynami
 [@foxandtheflu](https://bsky.app/profile/foxandtheflu.bsky.app)
 :::
 :::
+::::
+
+::: {.contact-intro-logo}
+![](images/web/branding/fox-lab-logo.png){fig-alt="Fox Lab logo: an orange fox inside a virus silhouette with the words Fox Lab." width=220 height=220 decoding="async"}
+:::
+:::::
 
 ## Location And Affiliation
 

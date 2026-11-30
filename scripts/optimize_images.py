@@ -36,5 +36,8 @@ with Image.open(IMAGES / "people" / "spencer-fox.jpeg") as image:
     image = ImageOps.exif_transpose(image).convert("RGB")
     logo = ImageOps.fit(image, (128, 128), Image.Resampling.LANCZOS)
     logo.save(branding / "portrait.jpg", quality=85, optimize=True)
-    logo.resize((48, 48), Image.Resampling.LANCZOS).save(branding / "favicon.png", optimize=True)
+# Keep the favicon tied to the fox artwork rather than the navigation portrait.
+with Image.open(branding / "fox-head.png") as image:
+    image.convert("RGBA").resize((64, 64), Image.Resampling.LANCZOS).save(
+        branding / "fox-favicon.png", optimize=True)
 print(f"Image copies: {before / 1e6:.1f} MB → {after / 1e6:.1f} MB")

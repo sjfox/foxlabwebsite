@@ -58,6 +58,64 @@ h2 {
   border-radius: 0;
 }
 
+.home-intro,
+.contact-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin: 2.5rem 0;
+}
+
+.home-intro h2 {
+  margin-top: 0;
+}
+
+.home-intro-copy > p:last-child,
+.home-intro-logo p,
+.home-intro-logo figure,
+.contact-intro-logo p {
+  margin-bottom: 0;
+}
+
+.home-intro-logo img,
+.contact-intro-logo img,
+.footer-brand img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.contact-intro {
+  margin-top: 1.5rem;
+}
+
+.contact-intro .feature-grid {
+  margin-bottom: 0;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.footer-brand > a {
+  flex: 0 0 128px;
+}
+
+.footer-brand strong {
+  color: var(--fox-ink);
+  font-size: 1.05rem;
+}
+
+.nav-footer:has(.footer-brand) {
+  align-items: center;
+}
+
 main:has(.hero) > #title-block-header {
   display: none;
 }
@@ -590,6 +648,23 @@ main:has(.profile-hero) > #title-block-header {
 }
 
 @media (max-width: 760px) {
+  .home-intro,
+  .contact-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-intro-logo,
+  .contact-intro-logo {
+    width: 180px;
+    justify-self: center;
+  }
+
+  .footer-brand {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+  }
+
   .photo-slot-compact img {
     aspect-ratio: 2 / 1;
   }

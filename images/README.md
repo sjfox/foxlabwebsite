@@ -22,7 +22,13 @@ For blog and profile pages, prefix image paths with `../../`. For news, use `../
 
 Keep `fig-alt` meaningful: the caption alone does not become an image alternative in Quarto. For scientific figures, describe the variables and the main pattern rather than just saying “results.” Add `image-alt` to blog front matter so listing thumbnails also have alternatives.
 
-The 128-pixel navigation portrait and 48-pixel favicon are in `images/web/branding/`.
+Branding assets are in `images/web/branding/`. The 64-pixel `fox-favicon.png` uses the fox head extracted from the supplied Fox Lab logo, with a transparent background, and is used for both the favicon and the navigation logo. Its distinct filename avoids reusing older cached favicons. `fox-head.png` preserves the larger cutout for future exports. `fox-mark.svg` is the older navigation artwork, retained for reference.
+
+`fox-lab-logo.png` is a 640-pixel copy of the supplied full logo, used beside the homepage and contact introductions and in the site footer. CSS blends its white background into the page surface.
+
+The fox cutout was made with the built-in image generation tool using this prompt:
+
+> Use case: background-extraction. Asset type: website favicon. Extract ONLY the central fox head from the supplied Fox Lab logo, preserving its exact symmetrical orange, white, and near-black shapes, pointed ears, black eye markings and black nose. Remove the entire virus silhouette and all FOX LAB lettering. Preserve black areas that belong to the fox (inner ears, eyes, nose), white cheeks and white ear accents. Genuine transparent background around the fox, including between and outside ears. Center the complete fox head in a square canvas, filling about 92% of the width, with small even padding and no cropping. Crisp flat vector-like edges, no shadows, no new text or decorative elements. Keep the original fox identity and proportions unchanged.
 
 ## Photo review placeholders
 

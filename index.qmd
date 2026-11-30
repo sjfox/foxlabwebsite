@@ -37,9 +37,17 @@ Hanging out on UGA's campus at the annual influenza conference in 2024.
 :::
 :::
 
+:::: {.home-intro}
+::: {.home-intro-copy}
 ## Prediction as a path to discovery
 
 When will an outbreak take off? How large could it become? Which forces will shape its trajectory? We bring epidemiology, biology, statistics, machine learning, and AI together to tackle these questions, and we use prediction as the ultimate test of whether we understand how diseases spread.
+:::
+
+::: {.home-intro-logo}
+![](images/web/branding/fox-lab-logo.png){fig-alt="Fox Lab logo: an orange fox inside a virus silhouette with the words Fox Lab." width=220 height=220 loading="lazy" decoding="async"}
+:::
+::::
 
 
 ::: {.feature-grid}
