@@ -38,7 +38,7 @@ The site renders to `docs/`. GitHub Actions builds and checks all pages, then de
 
 Repository: <https://github.com/sjfox/foxlabwebsite>.
 
-The website is currently unpublished for review, and the **Publish website** workflow is disabled. Updates to `main` do not publish the site. When ready to launch, re-enable the workflow, restore GitHub Pages with GitHub Actions as its source, and run the workflow manually. The workflow uses GitHub Pages with **GitHub Actions** as its publishing source. It does not require a `gh-pages` branch or a separate access token.
+The **Publish website** workflow builds, checks, and publishes the site automatically on every push to `main`. You can also run it manually from the repository's **Actions** tab. GitHub Pages must use **GitHub Actions** as its publishing source, and the workflow must be enabled. It does not require a `gh-pages` branch or a separate access token.
 
 The initial address is <https://sjfox.github.io/foxlabwebsite/>. The intended custom domain is <https://www.foxandtheflu.com/>.
 
