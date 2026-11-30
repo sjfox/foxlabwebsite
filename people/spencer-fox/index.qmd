@@ -1,6 +1,6 @@
 ---
 title: "Spencer J. Fox"
-description: "Spencer Fox is an epidemiologist, modeler, and principal investigator of The Fox Lab."
+description: "Spencer Fox studies infectious disease prediction and uses forecasting to test epidemiological theory at Northern Arizona University."
 image: ../../images/web/people/spencer-fox.jpeg
 title-block-style: none
 body-class: profile-page
@@ -18,7 +18,7 @@ body-class: profile-page
 
 I’m an Assistant Professor in the [School of Informatics, Computing, and Cyber Systems](https://in.nau.edu/school-informatics-computing-cyber-systems/) at Northern Arizona University in Flagstaff, Arizona.
 
-I’m an epidemiologist, modeler, and data scientist interested in making outbreak forecasts more useful for the people who have to make decisions with them.
+I’m an epidemiologist, modeler, and data scientist interested in predicting infectious disease dynamics—and using those predictions to discover how diseases spread.
 
 ::: {.profile-links}
 [Email](mailto:spencer.fox@nau.edu)
@@ -31,12 +31,12 @@ I’m an epidemiologist, modeler, and data scientist interested in making outbre
 
 ## The Short Version
 
-I build and evaluate infectious disease models, usually with public health questions close at hand. A lot of my work focuses on respiratory viruses, outbreak forecasting, collaborative forecast hubs, and the strange things models do when epidemics begin to turn.
+My research connects two questions: how can we predict infectious disease dynamics, and what can those predictions teach us about the processes that drive epidemics? I work across forecasting, risk assessment, and model development, with a particular interest in respiratory viruses and epidemic turning points.
 
-I’m especially drawn to projects that sit somewhere between a methodological puzzle and a real decision: enough statistical texture to be interesting, but grounded enough that someone might actually use the answer.
+I’m drawn to the space where epidemiological theory meets statistics, machine learning, and computation. I want to build methods that advance prediction while making our assumptions about disease dynamics explicit and testable. Public health collaborations give those ideas consequential tests.
 
 ::: {.profile-note}
-The recurring question behind much of my work is simple: how can we make a forecast more honest, more reliable, and more actionable without pretending that the future is less uncertain than it is?
+A forecast is a test of understanding: it asks our models to anticipate observations they have not yet seen. I want to learn from both the predictions that work and the failures that reveal a missing piece of the science.
 :::
 
 ## Questions I Keep Coming Back To
@@ -45,13 +45,13 @@ The recurring question behind much of my work is simple: how can we make a forec
 ::: {.profile-card}
 ### When Do Models Fail?
 
-Forecast errors are often most consequential near epidemic peaks and turning points. I’m interested in recognizing those failure modes and building practical ways to correct them.
+Epidemic peaks and turning points challenge our models. I study how those failures expose assumptions about disease dynamics, and whether adding epidemiological structure improves what we can predict.
 :::
 
 ::: {.profile-card}
 ### What Makes An Ensemble Work?
 
-More models are not automatically better. I study how forecast hubs, baselines, model selection, and ensemble design affect the predictions we ultimately communicate.
+Different models may capture different signals. I study what we gain by combining them, when complexity adds information, and how baselines and evaluation choices affect our conclusions.
 :::
 
 ::: {.profile-card}

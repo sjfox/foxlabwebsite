@@ -19,7 +19,7 @@ body-class: profile-page
 Annalise (Annie) Cramer is a PhD student in Epidemiology & Biostatistics at the University of Georgia and a member of The Fox Lab.
 
 ::: {.profile-links}
-[Email](mailto:Annalise.Cramer1@uga.edu)
+[Email](mailto:annalise.cramer1@uga.edu)
 [Back to the lab](../../people.qmd)
 :::
 :::
@@ -35,4 +35,4 @@ Annie passed the qualifying exam in May 2024, completing a milestone in the PhD 
 
 ## Get In Touch
 
-[Email Annalise Cramer](mailto:Annalise.Cramer1@uga.edu) · [Explore the lab’s research](../../research.qmd)
+[Email Annalise Cramer](mailto:annalise.cramer1@uga.edu) · [Explore the lab’s research](../../research.qmd)

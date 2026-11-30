@@ -1,23 +1,22 @@
 ---
 title: "Opportunities"
-description: "Current opportunities to join The Fox Lab."
+description: "Join The Fox Lab to advance infectious disease prediction at the intersection of epidemiology, statistics, machine learning, and AI."
 ---
 
-We are looking for people who want to build infectious disease models and forecasting tools that public health partners can actually use. The lab is a good fit for people who enjoy quantitative puzzles, care about public health impact, and want to work in the lively overlap between statistics, computation, epidemiology, and real-world decision-making.
+Help us discover what makes epidemics predictable. We are looking for people who want to develop new methods for forecasting and risk assessment—and use prediction to test ideas about disease dynamics. The lab brings epidemiology together with statistics, machine learning, and AI, with opportunities to connect fundamental questions to public health impact.
 
-::: {.photo-slot .photo-slot-wide}
-![Photo placeholder: picture yourself here.](images/web/placeholders/joining-the-lab.svg){fig-alt="Photo placeholder for picture yourself here." loading="lazy" decoding="async"}
+::: {.photo-slot .photo-slot-natural}
+![](images/web/general/opportunities-photo.jpg){fig-alt="Four people standing together at a Grand Canyon overlook." loading="lazy" decoding="async"}
 
 ::: {.photo-slot-caption}
-**Picture yourself here**\
-Suggested photo: Students collaborating in an NAU workspace or a welcoming campus scene.
+At the Grand Canyon.
 :::
 :::
 
 ::: {.opportunity}
 ## Postdoctoral Researchers
 
-We are interested in postdocs who want to lead ambitious work in infectious disease forecasting, forecast hub design, model augmentation, genomic surveillance, or public health modeling infrastructure. A postdoc in the Fox Lab would have room to shape their own research direction while contributing to projects with public health and academic partners.
+We are interested in postdocs who want to lead research on disease predictability, predictive tests of epidemiological theory, and methods that connect statistical learning with mechanistic models. Directions could include forecasting, risk assessment, ML and AI for disease dynamics, model augmentation, ensembles, or genomic surveillance. There is room to shape an independent research direction alongside collaborations with academic and public health partners.
 
 Strong candidates might have experience in one or more of these areas: infectious disease modeling, Bayesian statistics, machine learning, simulation, forecast evaluation, software development, public health surveillance data, or pathogen genomics. Nobody needs to cover all of these areas. In fact, please do not wait until you look like an impossible job ad.
 
@@ -27,9 +26,9 @@ Postdocs should expect to publish papers, build reusable tools or analyses, ment
 ::: {.opportunity}
 ## Doctoral Students
 
-We are actively seeking doctoral students interested in infectious disease forecasting and related computational public health projects. Spencer can currently accept students through NAU Informatics graduate programs, including informatics, health and bioinformatics, and ecoinformatics.
+We are actively seeking doctoral students interested in infectious disease dynamics, prediction, and computational approaches to epidemiological discovery. Spencer can currently accept students through NAU Informatics graduate programs, including informatics, health and bioinformatics, and ecoinformatics.
 
-Students could work on projects involving respiratory virus forecasting, ensemble design, epimodulation, international outbreak forecasting, genomic surveillance, public health decision support, or new modeling methods.
+Students could investigate what limits epidemic predictability, which biological mechanisms improve forecasts, how statistical and machine learning models can incorporate disease dynamics, or what genomic and surveillance data reveal about emerging risks.
 
 You do not need to arrive as a finished modeler. The most important qualities are curiosity, persistence, care with data, excitement about public health, and a willingness to learn technical skills in a collaborative environment.
 :::
@@ -54,4 +53,4 @@ It is completely fine if your ideas are still early. A good first email does not
 
 ## What The Lab Offers
 
-The Fox Lab aims to provide careful mentoring, collaborative projects, quantitative training, publication opportunities, conference participation, and a research environment where people can grow into independent scientists. We value open communication, reproducible work, kindness, intellectual honesty, and science that stays connected to the people it is meant to serve.
+The Fox Lab aims to provide careful mentoring, collaborative projects, quantitative training, publication opportunities, conference participation, and a research environment where people can grow into independent scientists. Trainees can develop new methods, test scientific ideas, and work with partners who bring different perspectives on disease dynamics.

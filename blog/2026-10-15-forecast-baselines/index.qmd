@@ -1,0 +1,60 @@
+---
+title: "New preprint - Small choices in baseline models change the benchmark"
+description: "PhD student Ehsan Suez shows how baseline model design changes forecast performance and the benchmark for other models."
+author: "The Fox Lab"
+date: "2026-03-20"
+draft: false
+categories:
+  - Research Papers
+  - Forecasting Methods
+  - Forecast Evaluation
+  - Respiratory Viruses
+image: ../../images/web/publications/forecast-baselines/figure-1-baseline-choices.png
+image-alt: "Four panels show how flatline and drift forecasts change when trained on different amounts of COVID-19 hospitalization data, with and without a transformation."
+---
+
+![](../../images/web/publications/forecast-baselines/preprint-title.png){fig-alt="Title and authors of Basic Baseline model design choices can substantially influence performance in collaborative forecast hubs, by Ehsan Suez and Spencer J. Fox, affiliated with the University of Georgia and Northern Arizona University." loading="eager" decoding="async"}
+
+## Motivation
+Since the secondish forecast competition for influenza, Baseline models that are used to benchmark the forecast performance of other models have been submitted alongside the "real" forecast models. These benchmark models were what forecasters first wanted to outperform before they decided to devote more time to a model. If after some tuning you weren't able to beat the Baseline, most modelers would give up on the approach and move on to more promising pastures, making the benchmark model pretty important for how people perceived their models.
+
+Given that import, we were surprised a couple of years ago to find that very little work existed that investigated the design of these models, and additionally that the common parameters of Hub Baselines weren't that well documented in code or within the hub papers. At the time there was this nice [comparison](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285215) for WNV, and since we started the project Stapper et al had a really nice [investigation of the topic](https://www.medrxiv.org/content/10.1101/2025.08.01.25332807v2). 
+
+Building on this work, **Fox Lab PhD student Ehsan Suez** investigated how simple design choices affect respiratory virus forecasts, which we're excited to have out as a [preprint](https://www.medrxiv.org/content/10.64898/2026.03.18.26348748v1) now.
+
+## The types of Baseline models
+
+We break the most common Baseline models into **trend** models that use recent inter-observation differences to make forecasts and **seasonal** models that use historical seasonal patterns to make forecasts. Within **trend** models we further divide them into **flatline** (aka persistence) ones that hold predictions constant at the most recent observations, and **drift** ones that use recent observed slopes.
+
+## How trend model design impacts performance
+
+Ehsan compared versions that varied flatline and drift trend models in two ways:
+
+1. How much historical data informed the forecast.
+2. Whether observations were transformed before forecasts were made.
+
+We tested forecasts one to four weeks ahead for COVID-19, influenza, and RSV hospital admissions, plus weighted influenza-like illness. We can see how the different choices impact forecasts in a motivating example. Drift model forecasts have a slope to them, though when all data are used they mostly converge to the flatline model. Using fewer observations and transformations both alter the variance of the forecasts.
+
+![The same outbreak history produces different forecasts depending on the baseline's settings.](../../images/web/publications/forecast-baselines/figure-1-baseline-choices.png){fig-alt="Four COVID-19 hospitalization panels compare flatline forecasts in purple and drift forecasts in orange. With ten recent observations, drift predicts continued growth; using all historical observations makes drift nearly flat. Transforming the data changes the uncertainty bands." loading="lazy" decoding="async"}
+
+
+Across the diseases, we found that transforming the data almost always improved the forecast performance, and that the best performance of the model was found either when ~10 observations were used or when all of the observations were used.
+
+![WIS across the different diseases depends on the Baseline model configuration](../../images/web/publications/forecast-baselines/figure-3-training-window.png){fig-alt="Four panels plot weighted interval score against training-window length for COVID-19, influenza, weighted influenza-like illness, and RSV. Transformed flatline models, shown as solid purple lines, generally have low scores with short recent windows. Drift variants are orange, and dotted lines indicate untransformed data." loading="lazy" decoding="async"}
+
+## Seasonal models
+
+Ultimatley we compared the trend models do the seasonal ones and found that trend models outperformed seasonal variants, because of their abilities to stay closer to the recent observations. However, seasonal models are still useful benchmarks and in our other work we've found them to be helpful particularly when data are revised significantly after they are published. In those cases, the recent trends can be deceiving and the seasonal models can outperform other approaches.
+
+
+![Flatline forecasts (blue) stay close to recent observations, while seasonal forecasts (red) follow historical seasonal patterns. T](../../images/web/publications/forecast-baselines/seasonal-vs-flatline.png){fig-alt="Nine panels compare blue flatline and red seasonal forecasts with observed national weighted influenza-like illness in black. Seasonal forecasts diverge from the unusually low activity in 2020–21 and the early peak in 2022–23." loading="lazy" decoding="async"}
+
+## What This Means For Forecast Evaluation
+
+In all cases we identified Baseline models that could have outperformed the current hub models, suggesting we can create stricter benchmarks for each of the hubs. Given the differences observed across models, we agree with many previous researchers that it may make sense to have multiple Baseline models as part of hubs. Overall, though, our work suggests that the design of the models matters for the performance and we highlight the need for better documentation and archiving of Baseline model approaches. 
+
+## Read The Study
+
+- [Preprint on medRxiv](https://www.medrxiv.org/content/10.64898/2026.03.18.26348748v1)
+- [Data and analysis code](https://github.com/Ehsan-suez/baseline-work)
+

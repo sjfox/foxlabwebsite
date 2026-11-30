@@ -4,6 +4,8 @@ The published and versioned images live in `images/web/`, organized into `home`,
 
 Original photographs and the WordPress media archive remain in the other folders under `images/`. They are preserved locally, excluded from Git, and not deployed. Keep a separate backup of those originals; a repository clone contains only the web copies.
 
+To update an existing headshot, replace its original in `images/people/` using the same filename, then restart the preview or render the site. Both build profiles refresh the smaller web copy when the original is newer. For a terminal preview, run `quarto preview --render all` (add `--profile review` for drafts). Commit the updated file in `images/web/people/` to include it in the published site. Local photo syncing uses Pillow.
+
 ## Adding or replacing images
 
 Add an appropriately sized image directly to `images/web/<folder>/` and reference that path from the page. Aim for 1000 pixels on the longest side for headshots, 1600 for photographs, and 2000 for the homepage background. Use JPEG for photographs, ideally below 500 KB. Keep scientific diagrams as PNG at sufficient resolution for readable labels.

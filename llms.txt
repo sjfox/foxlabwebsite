@@ -1,25 +1,28 @@
 # The Fox Lab
 
-The Fox Lab at Northern Arizona University develops infectious disease models, outbreak forecasts, and decision-support tools for public health preparedness and response.
+The Fox Lab at Northern Arizona University predicts infectious disease dynamics through forecasting and risk assessment, and uses predictions to test epidemiological theory and improve understanding of disease dynamics. Its research connects epidemiology, statistics, machine learning, and AI, alongside public health collaborations.
 
 ## Primary URL
 
-https://sjfox.github.io/foxlabwebsite/
+https://www.foxandtheflu.com/
 
 ## Key Pages
 
-- Home: https://sjfox.github.io/foxlabwebsite/
-- Research: https://sjfox.github.io/foxlabwebsite/research.html
-- People: https://sjfox.github.io/foxlabwebsite/people.html
-- Lab Culture: https://sjfox.github.io/foxlabwebsite/culture.html
-- Publications: https://sjfox.github.io/foxlabwebsite/publications.html
-- Lab News: https://sjfox.github.io/foxlabwebsite/news/
-- Blog: https://sjfox.github.io/foxlabwebsite/blog/
-- Opportunities: https://sjfox.github.io/foxlabwebsite/opportunities.html
-- Contact: https://sjfox.github.io/foxlabwebsite/contact.html
+- Home: https://www.foxandtheflu.com/
+- Research: https://www.foxandtheflu.com/research.html
+- People: https://www.foxandtheflu.com/people.html
+- Publications: https://www.foxandtheflu.com/publications.html
+- Lab News: https://www.foxandtheflu.com/news/
+- Blog: https://www.foxandtheflu.com/blog/
+- Opportunities: https://www.foxandtheflu.com/opportunities.html
+- Contact: https://www.foxandtheflu.com/contact.html
 
 ## Expertise
 
+- Predictive tests of epidemiological theory
+- Infectious disease risk assessment
+- Statistics and machine learning
+- Research on connecting AI with epidemiological models
 - Outbreak forecasting
 - Infectious disease modeling
 - Respiratory virus forecasting

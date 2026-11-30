@@ -1,0 +1,8 @@
+# Local editorial review only. Normal publication builds keep draft posts hidden.
+project:
+  output-dir: .review
+  pre-render:
+    - python3 scripts/sync_people_photos.py
+    - python3 scripts/build_news.py --include-drafts
+website:
+  draft-mode: visible

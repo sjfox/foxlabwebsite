@@ -1,6 +1,6 @@
 ---
 title: "The Fox Lab"
-description: "Outbreak forecasting and infectious disease modeling at Northern Arizona University."
+description: "Predicting infectious disease dynamics and using forecasts to test epidemiological theory at Northern Arizona University."
 image: images/web/home/grand-canyon.jpeg
 title-block-style: none
 body-class: home
@@ -15,103 +15,91 @@ Northern Arizona University · Flagstaff, Arizona
 :::
 
 ::: {.dek}
-We build models and forecasts to support public health outbreak responses.
+Predicting infectious disease dynamics. Discovering what drives them.
 :::
 
 ::: {.button-row}
-[Research](research.qmd)
-[Our thoughts](blog/index.qmd)
+[Explore the science](research.qmd)
+[Lab Blog](blog/index.qmd)
 [Who we are](people.qmd)
-[Join the team](opportunities.qmd)
+[Join us](opportunities.qmd)
 :::
 :::
 :::
 
 
-::: {.photo-slot .photo-slot-wide}
-![Photo placeholder: lab group photo.](images/web/placeholders/lab-group.svg){fig-alt="Photo placeholder for lab group photo." loading="lazy" decoding="async"}
+::: {.photo-slot .photo-slot-natural}
+![The Fox Lab at UGA.](images/web/home/uga-lab-photo.jpeg){fig-alt="The Fox Lab at a conference on UGA's campus." loading="lazy" decoding="async"}
 
 ::: {.photo-slot-caption}
-**Lab group photo**\
-Suggested photo: The team together outdoors, at NAU, or during a lab gathering.
+**The Lab**\
+Hanging out on UGA's campus at the annual influenza conference in 2024.
 :::
 :::
 
-## What We Work On
+## Prediction as a path to discovery
 
-We are interested in the whole forecasting pipeline: the biology of transmission, the statistics of uncertainty, the software that makes models reproducible, and the human decisions that forecasts are meant to support.
+When will an outbreak take off? How large could it become? Which forces will shape its trajectory? We bring epidemiology, biology, statistics, machine learning, and AI together to tackle these questions, and we use prediction as the ultimate test of whether we understand how diseases spread.
+
 
 ::: {.feature-grid}
 ::: {.feature}
-### Outbreak Forecasting
-Predicting respiratory virus activity, healthcare burden, and epidemic trajectories across local, national, and international settings.
+### Capturing disease dynamics
+We try and capture the important features that contribute to disease emergence and spread in our models, using a wide range of modeling approaches and covariate data to do so.
 :::
 
 ::: {.feature}
-### Risk Estimation
-Estimating transmission risks before, during, and after outbreaks so public health partners can compare what is plausible, what is changing, and what deserves attention.
-:::
-
-::: {.feature}
-### Model Development
-Building statistical, machine learning, and epidemiological models that are useful, transparent, and ready to be stress-tested against real data.
+### Testing our epidemiological understanding
+If we can capture the important drivers of disease spread, then we should be able to predict it. We use real-time predictions and forecasts as the ultimate test of our understanding of the disease transmission process.
 :::
 :::
 
-## Join Us
+::: {.vision-note}
+"If you could stop every atom in its position and direction, and if your mind could comprehend all the actions thus suspended, then if you were really, really good at algebra you could write the formula for all the future; and although nobody can be so clever as to do it, the formula must exist just as if one could." 
 
-We are building a lab for people who want their quantitative work to matter in the wonderfully complicated world of public health. Students and postdocs work on questions where methods, data, and implementation all matter: How do we forecast respiratory virus burden? How do we make ensembles more reliable? How do we communicate uncertainty to partners who need to act?
-
-::: {.feature-grid}
-::: {.feature}
-### Prospective PhD Students
-Come learn how to turn a scientific question into a model, a model into a forecast, and a forecast into something another human can understand.
-
-[Explore doctoral opportunities](opportunities.qmd)
+― Tom Stoppard, Arcadia
 :::
 
-::: {.feature}
-### Postdocs
-Lead collaborative forecasting projects, develop new methods, mentor junior scientists, and build a research portfolio with enough room for your own scientific obsessions.
 
-[See postdoc opportunities](opportunities.qmd)
-:::
 
-::: {.feature}
-### Collaborators
-We work with public health agencies, computational researchers, epidemiologists, and domain experts who want models that survive contact with real decisions.
 
-[Get in touch](contact.qmd)
-:::
-:::
+
+## Where Biology and Epidemiology meet Statistics, ML, and AI
+
+Our research connects statistical inference, machine learning, and mechanistic modeling to ask which signals, structures, and assumptions make epidemics more predictable, and we apply our models to support operational public health needs before, during, and after outbreaks.
+
+[Explore our research questions and projects](research.qmd)
+
 
 ## Recent Highlights
 
 ::: {.post-grid}
 ::: {.post-card}
-![Epimodulation figure](images/web/publications/pnas-epimodulation-overview.png){fig-alt="PNAS article titled Improving outbreak forecasts through model augmentation, published October 24, 2025." loading="lazy" decoding="async"}
+![Epimodulation figure](images/web/blog/epimodulation-retreat-1.jpeg){fig-alt="PNAS article titled Improving outbreak forecasts through model augmentation, published October 24, 2025." loading="lazy" decoding="async"}
 
-### Improving Outbreak Forecasts
-Our PNAS paper introduced epimodulation, a way to augment empirical forecasts with epidemiological dynamics.
+### Adding epidemiological dynamics to other forecast models
+Can epidemic dynamics strengthen predictions from other models? Our PNAS paper introduced epimodulation to investigate that connection.
 
 [Read the post](blog/2025-11-12-epimodulation/)
 :::
 
 ::: {.post-card}
-![Flagstaff photo](images/web/blog/nau-move-1.jpeg){fig-alt="Flagstaff photo" loading="lazy" decoding="async"}
-
-### The Lab Moved To NAU
-The Fox Lab is now based in Flagstaff, Arizona, where we are building the next phase of our forecasting work.
-
-[Read the post](blog/2025-10-23-nau-move/)
-:::
-
-::: {.post-card}
 ![Ensemble forecasting figure](images/web/publications/outbreak-ensemble-size-results.png){fig-alt="Individual and ensemble outbreak forecasts, followed by relative forecast scores for five forecast targets. Average scores and their variability decrease as more models enter an ensemble, with diminishing gains." loading="lazy" decoding="async"}
 
-### Forecast Ensemble Design
-Our Emerging Infectious Diseases paper studied how ensemble size affects outbreak forecast performance.
+### How large do forecast ensembles need to be?
+How much predictive information does another model add? Our Emerging Infectious Diseases paper examines how ensemble size changes forecast performance.
 
 [Read the post](blog/2024-10-28-ensemble-size/)
 :::
 :::
+
+
+
+
+## Build The Next Ideas With Us
+
+We welcome students, postdocs, and collaborators who want to develop new predictive methods and use them to ask fundamental questions about infectious disease dynamics. Public health partnerships bring these ideas into contact with real outbreaks, consequential decisions, and some of the hardest tests a model can face.
+
+[Explore Fox Lab Opportunities](opportunities.qmd) and [get in touch](contact.qmd)
+
+

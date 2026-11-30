@@ -1,0 +1,34 @@
+---
+title: "Holding the line on measles"
+description: "In this commentary, Spencer and Amy Winter discuss the progress and setbacks towards Measles elimination globally, and how recent changes in the U.S. may impact future dynamics."
+author: "The Fox Lab"
+date: "2025-05-30"
+draft: false
+categories:
+  - Research Papers
+  - Infectious Disease Dynamics
+  - Measles
+  - Vaccination
+  - Public Health
+image: ../../images/web/publications/measles-resurgence/supplementary-figure-1-coverage-and-elimination.png
+image-alt: "Historical measles vaccination coverage and elimination status, showing long-term gains alongside recent setbacks."
+---
+
+Measles public health responses are an amazing success story. It is one of the most transmissible infectious diseases, but has been eliminated from over 100 countries globally through sustained vaccination efforts. Recent vaccination and global health trends are leading to lost ground in the fight against measles, and Amy and I covered the background and history recently in [Measles is resurging in the Americas and the world is watching](https://doi.org/10.1038/s41579-025-01198-3), a *Nature Reviews Microbiology* commentary.
+
+## Elimination needs sustained investments
+
+The piece is short and written in an accessible way, so I suggest you read it in full, but I just wanted to discuss my favorite part of this writing process. Amy was able to obtain data on vaccination counts and disease transmission status for nearly all of the countries globally. Overall, we were able to show the dramatic rise of vaccinations globally since 1980 around the world, a huge public health success (a). However, along this backdrop we highlighted the recent declines in vaccination rates in the U.S. that given measles an opening to transmit and regain ground here (c). 
+
+Placing U.S. trends in context globally, we also show that elimination of measles is hard to maintain, and of the 113 that have ever acheived elimination status for measles 19 have subsequently lost it for some period of time (b). I thought this was interesting and important to highlight that globally there is a strong trend of 10 steps forward followed by 1 step back. While we are currently in the 1-2 step back phase in the U.S., we know how to eliminate measles and with a renewed and sustained effort will be able to do so.
+
+
+![Vaccination coverage globally and in the U.S. alongside the timeline of disease transmission status for the 113 countries that have ever achieved measles elimination.](../../images/web/publications/measles-resurgence/supplementary-figure-1-coverage-and-elimination.png){fig-alt="Three historical panels show measles vaccination and elimination. One-dose coverage increases over decades across WHO regions but later stalls or falls. US kindergarten two-dose MMR coverage declines after 2019, with regional differences. A country-by-year chart shows that some countries regained sustained measles transmission after achieving elimination." loading="lazy" decoding="async"}
+
+
+## Read The Commentary
+
+- [Article in Nature Reviews Microbiology](https://doi.org/10.1038/s41579-025-01198-3)
+- [Supplementary figure and methods](https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41579-025-01198-3/MediaObjects/41579_2025_1198_MOESM1_ESM.pdf)
+
+![A consequence of writing this piece was a mind meld between Amy and I and we started accidentally matching our outfits.](../../images/web/publications/measles-resurgence/amy-spencer-matching.jpeg){fig-alt="Amy Winter and Spencer Fox posing together in matching outfits." loading="lazy" decoding="async"}

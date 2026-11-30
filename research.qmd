@@ -1,83 +1,89 @@
 ---
 title: "Research"
-description: "Research themes in outbreak forecasting and infectious disease modeling."
 image: images/web/publications/pnas-epimodulation-covid-results.png
 ---
 
-The Fox Lab studies infectious disease dynamics with one practical goal: make public health forecasting sharper, more transparent, and more useful when decisions are moving fast.
+We want to understand how infectious diseases spread. To do so, we build models that capture the underlying processes either mechanistically or through covariate data, and then test our theories through real-time predictions. When (not if!) our predictions fail, we see that as an opportunity to improve both our models and our understanding of disease dynamics.
 
-We specialize in bringing together population-level infectious disease data, epidemiological models, statistical inference, simulation, and forecast evaluation. Much of our work focuses on respiratory viruses like influenza, COVID-19, and RSV, while keeping the modeling toolbox flexible enough for whatever infectious disease question comes next.
+## Two types of predictions our group focuses on
 
-::: {.photo-slot .photo-slot-wide}
-![Photo placeholder: research in action.](images/web/placeholders/research-in-action.svg){fig-alt="Photo placeholder for research in action." loading="lazy" decoding="async"}
+::: {.feature-grid .prediction-panels}
+::: {.feature}
+### Risk assessments
+
+**What will happen in a new outbreak?**
+
+Before a disease emerges or spreads in a region, we try and predict how it would begin and how far it would spread.
+:::
+
+::: {.feature}
+### Forecasts
+
+**What happens next in a pandemic or epidemic?**
+
+Using all of the information up to today, we produce models that predict how an epidemic will progress over the next few weeks.
+:::
+:::
+
+In both cases, the model is a hypothesis about how diseases spread. When we get new data, we can identify how right or wrong we were.
+
+
+## Forecasts as a lens for epidemiological discovery
+
+Retrospective modeling is an important part of the scientific process, but experiences with influenza and COVID-19 modeling efforts show that many models with different features can equally explain the past. We see this as a major issue in the field, so we focus our efforts on developing models that can be falsified and tested against unseen (i.e. future) data. Much of our work happens by competing our models against others in the field, but we follow this ethos through all of our projects. We (1) propose mechanisms, (2) make predictions, (3) evaluate them, and (4) revise the theory.
+
+::: {.photo-slot .photo-slot-natural}
+![The people behind the models.](images/web/research/people-behind-the-models.jpg){fig-alt="Four people seated together at a table in a food hall, smiling for a group photo." loading="lazy" decoding="async"}
 
 ::: {.photo-slot-caption}
-**Research in action**\
-Suggested photo: Lab members working through forecasts at a whiteboard or sharing a screen.
+**The people behind the models**\
+Trivia night at Krog Street Market in Atlanta.
 :::
 :::
 
-## Project Areas
 
-::: {.feature-grid}
-::: {.feature}
-### Respiratory Virus Forecasting
-We build forecasts for influenza, COVID-19, RSV, and related healthcare burden. The fun part is also the hard part: turning incomplete surveillance signals into useful probabilistic statements about what could happen next.
+## Current Research Plans
 
-[FluSight forecast evaluation](https://doi.org/10.1038/s41467-024-50601-9) · [Respiratory hospitalization burden](https://doi.org/10.3201/eid3103.240594)
-:::
+### Identifying the regions and time periods most at risk for arbovirus outbreaks?
 
-::: {.feature}
-### Forecast Hubs And Ensembles
-We study the mechanics of collaborative forecasting: how many models are enough, what makes a fair baseline, when ensembles help, and how forecast performance should be judged when the future refuses to sit still.
+Traditional environmental estimates for arbovirus transmission has highlighted numerous areas in the U.S. that could sustain arbovirus epidemics like malaria or dengue. Transmission of these viruses has thus far been limited. Building off work we did during the Zika pandemic to estimate risks across Texas, we are expanding to estimate outbreak risks nationwide for WNV, dengue, Zika, and malaria.
 
-[Ensemble design paper](https://doi.org/10.3201/eid3009.240026) · [Analysis code](https://github.com/sjfox/ensemble-size) · [Baseline design preprint](https://doi.org/10.64898/2026.03.18.26348748)
-:::
+![Estimated Zika transmission potential (R₀) by month and county in Texas, based on data through January 2017. Figure 2 from [Fox et al.](https://pubmed.ncbi.nlm.nih.gov/31199809/)](images/web/research/texas-monthly-zika-transmission.png){fig-alt="Twelve monthly maps show estimated Zika transmission potential by Texas county. Estimates are low in winter and highest in eastern and southern Texas in summer." loading="lazy" decoding="async"}
 
-::: {.feature}
-### Epimodulation And Model Augmentation
-We develop ways to blend empirical forecasting models with epidemic dynamics. Epimodulation is one example: a framework for adding outbreak structure after a forecast is generated, especially when models struggle near epidemic peaks.
+Related work: [Assessing real-time Zika risk in the United States, Castro, Fox, et al.](https://link.springer.com/article/10.1186/s12879-017-2394-9).
 
-[Epimodulation paper](https://doi.org/10.1073/pnas.2508575122) · [Project explainer](blog/2025-11-12-epimodulation/)
-:::
 
-::: {.feature}
-### International Public Health Forecasting
-We collaborate on forecasting work in places where data streams, seasonal patterns, healthcare systems, and decision contexts differ from the United States. Better forecasting should travel well, but it should not pretend every setting is the same.
+### Using genomic data to inform disease forecasts
 
-[Forecasting work in Paraguay](news/index.qmd#mid-season-report-in-paraguay) · [CDC forecasting collaboration](news/index.qmd#cdc-on-site-forecasting-meeting)
-:::
+The size of an influenza season is still difficult to predict, but we know that immune escape from antigenic drift and shift and vaccine strain matches are important contributors. To date, few groups have used this information to improve seasonal influenza forecasts. Our hope is that these phylo-informed forecasts improve on our current state-of-the-art forecast models. 
 
-::: {.feature}
-### Genomic Surveillance And Sampling
-We study how pathogen genomic data can inform outbreak response, including sampling design, representativeness, and the wonderfully practical question of how much data are enough to act responsibly.
+![Three model predictions for the future prevalence of COVID-19 variants from the [Variant Nowcast Hub paper](https://arxiv.org/abs/2606.07129).](images/web/news/variant-nowcast-comparison.png){fig-alt="Nine panels compare observed and modeled variant proportions across three states and three nowcasting models." loading="lazy" decoding="async"}
 
-[Genomic sampling research at InsightNet](news/index.qmd#cdc-insightnet-annual-meeting)
-:::
+Related work: [Real-Time Projections of SARS-CoV-2 B.1.1.7 Variant in a University Setting, Texas, USA, Johnson et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8632165/).
 
-::: {.feature}
-### Modeling Training And Translation
-We create training materials and decision frameworks that help public health practitioners choose, interpret, and challenge infectious disease models instead of treating them like black boxes.
 
-[Simulation-based inference course materials](https://rubbislam.quarto.pub/episim/) · [Public health modeling training](news/index.qmd#filming-public-health-modeling-training-in-austin)
-:::
-:::
+### Expanding seasonal disease forecasting globally.
 
-## How We Work
+Our group has focused on building seasonal disease forecast models that can be used generically across pathogens and regions. Our goal is to use these models to expand access to real-time forecasting to regions that have typically not had forecasts such as local jurisdictions in the U.S. or hundreds of countries around the world. To that end we have been developing a forecast tool called The MicroHub that puts forecasting into the hands of public health officials alongside a number of new, generalized forecast models that we plan to deploy globally.
 
-We like models that have to earn their keep. That means building methods, testing them carefully, explaining their limits, and working with public health partners early enough that the modeling question is still connected to the decision.
+![INFLAenza produces forecasts through separating dynamics into seasonal, spatial, and temporal ones in a generic way. Figure 4 from [Case, Salcedo, and Fox](blog/2026-10-15-inflaenza/).](images/web/publications/inflaenza/figure-4-disease-patterns.png){fig-alt="INFLAenza model estimates show sharper winter seasonality for influenza and RSV and a broader pattern for COVID-19, alongside short-term changes and differences across locations." loading="lazy" decoding="async"}
 
-We are especially interested in interdisciplinary work that integrates ecological, behavioral, immunological, and evolutionary dynamics into infectious disease models. We also care about the craft of doing science well: reproducible analysis, clear writing, thoughtful visualization, generous collaboration, and a healthy skepticism of our own favorite ideas.
+Related work: 
 
-::: {.photo-slot .photo-slot-compact}
-![Photo placeholder: working with public health partners.](images/web/placeholders/public-health-partners.svg){fig-alt="Photo placeholder for working with public health partners." loading="lazy" decoding="async"}
+1. [Basic baseline model design choices can substantially influence performance in collaborative forecast hubs, Suez & Fox.](/blog/2026-10-15-forecast-baselines/)
+2. [Optimizing disease outbreak forecast ensembles.](/blog/2024-10-28-ensemble-size/)
+3. [MicroHub tool.](https://github.com/sjfox/microhub)
+4. Paraguay Forecast Hub in Lab News
+   - [Mid-season forecasting visit to Asunción](news/index.qmd#mid-season-report-in-paraguay)
+   - [Brynn Case’s OPTIONS XII presentation on the Paraguay forecasts](news/index.qmd#brynns-award-winning-options-xii-presentation)
+
+
+
+::: {.photo-slot .photo-slot-natural}
+![Autumn mountain landscape.](images/web/research/autumn-mountain-landscape.jpg){fig-alt="Golden autumn trees and dark green conifers cover mountain slopes beneath a blue sky with wispy clouds." loading="lazy" decoding="async"}
 
 ::: {.photo-slot-caption}
-**Working with public health partners**\
-Suggested photo: A workshop, partner meeting, or field visit with permission from everyone pictured.
+**Where we do our best thinking**\
+The Rocky mountains in the fall are inspiring!
 :::
 :::
-
-## Tools And Skills
-
-Our projects often involve R, statistical programming, Bayesian and simulation-based inference, forecast evaluation, reproducible workflows, data visualization, and collaboration with public health partners. People do not need to arrive knowing all of these things. Curiosity, care, humility around data, and a willingness to learn are more important than checking every technical box on day one.

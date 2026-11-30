@@ -1,28 +1,175 @@
 [
   {
-    "date": "2025-10",
-    "title": "New publication in PNAS",
-    "summary": "The lab's newest forecasting paper was published in PNAS.",
-    "details": "Congratulations to coauthors Casey Gibson, Emily Javan, Susan Ptak, Oluwasegun Ibrahim, Michael Lachmann, and Lauren Meyers. The paper introduces epimodulation, a model augmentation approach for improving outbreak forecasts.",
-    "tags": ["publication", "forecasting", "epimodulation"],
-    "images": [],
-    "links": [{"label": "PNAS paper", "href": "https://www.pnas.org/doi/10.1073/pnas.2508575122"}]
+    "date": "2026-11-18",
+    "title": "New paper: Local forecasts outperform state-level forecasts",
+    "summary": "Our new PNAS paper investigating how the scale of forecasts can impact performance in the United States.",
+    "details": "During the COVID-19 pandemic we saw that local forecasting in Austin and around Texas was often more useful for local public health officials than the state-level forecasts happening in the normal hubs. Dongah Kim took on the task of looking into how local forecasts fared against state ones, to help us understand if local ones could really be more useful. The success of these local forecasts led our group to collaboratively start the Flu MetroCast Hub that currently provides local forecasts for about 200 jurisdictions. Congratulations to Dongah Kim and all of our collaborators!",
+    "tags": [
+      "publication",
+      "forecasting",
+      "machine-learning",
+      "influenza"
+    ],
+    "links": [
+      {
+        "label": "Read the published paper",
+        "href": "https://www.pnas.org/doi/10.1073/pnas.2616357123"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/local-influenza-forecasts.png",
+        "alt": "Chart comparing local forecasts in orange and state forecasts in gray against observed influenza emergency department visit percentages in red across six health service areas."
+      }
+    ]
   },
   {
-    "date": "2025-10",
-    "title": "New CSTE forecasting grant",
-    "summary": "The Fox Lab received an influenza forecasting grant from CSTE.",
-    "details": "The grant supports forecasting efforts for the upcoming influenza season and continues a multi-year partnership involving collaborators at UT Austin, Los Alamos National Laboratory, and NAU.",
-    "tags": ["grant", "influenza", "forecasting"],
-    "images": []
+    "date": "2026-09-02",
+    "title": "New preprint: Categorical forecasting for influenza",
+    "summary": "The first evaluation of how the categorical trend forecasts performed for influenza.",
+    "details": "Jessica Davis and Rebecca Borchering took on the herculean task of evaluating the first two years of categorical trend forecasts for influenza. Overall, a main conclusion is that we don't need more models to translate their forecasts into categorical ones, but rather we likely need more categorical-specific forecast models to be developed. Can't wait to see all of the new models teams produce now!",
+    "tags": [
+      "preprint",
+      "forecasting",
+      "ensemble",
+      "influenza"
+    ],
+    "links": [
+      {
+        "label": "Read the preprint",
+        "href": "https://www.medrxiv.org/content/10.64898/2026.08.31.26361843v1"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/categorical-flu-trends.png",
+        "alt": "Weekly stacked bars show the proportion of locations in five flu hospitalization trend categories, from large decrease to large increase, during the 2024–25 and 2025–26 seasons."
+      },
+      {
+        "src": "../images/web/news/categorical-flu-forecast-scores.png",
+        "alt": "Color-coded table compares categorical forecast scores across models for the 2024–25 flu season. Positive scores are shaded green and negative scores red."
+      }
+    ]
   },
   {
-    "date": "2025-10",
-    "title": "Arizona One Health workshop",
-    "summary": "Spencer represented NAU at the Arizona Department of Health Services One Health workshop in Phoenix.",
-    "details": "The workshop brought together university, state, and county public health partners to discuss One Health approaches for outbreak response across Arizona.",
-    "tags": ["public-health", "one-health", "arizona"],
-    "images": ["../images/web/news/one-health-workshop.jpeg"]
+    "date": "2026-06-29",
+    "title": "New preprint: Local forecasts outperform state-level forecasts",
+    "summary": "A new study of how to connect long-term projections over time to the data to update projections and make short-term forecasts.",
+    "details": "Really cool work led by Stefania Fiandrino and Alex Vespignani that explores how we can update scenario projections over time to keep them close to the real data and produce short-term forecasts. This is an approach related to our Scenariocast forecast model that we have been submitting to the FluSight hub for two years now and is almost ready to be preprinted. Fun to see it out now!",
+    "tags": [
+      "preprint",
+      "forecasting",
+      "ensemble",
+      "influenza"
+    ],
+    "links": [
+      {
+        "label": "Read the preprint",
+        "href": "https://www.medrxiv.org/content/10.64898/2026.06.26.26356648v1"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/adaptive-ensemble-projections.png",
+        "alt": "Diagram comparing the original ensemble with an adaptive ensemble that selects trajectories based on their fit to recent observations. In this example, the adaptive projection more closely tracks the observed epidemic peak."
+      }
+    ]
+  },
+  {
+    "date": "2026-06-08",
+    "title": "New preprint: local data sharpen influenza forecasts",
+    "summary": "A new study looking at how the geographic scale that forecasts are made impact their performance.",
+    "details": "During the COVID-19 pandemic we saw that local forecasting in Austin and around Texas was often more useful for local public health officials than the state-level forecasts happening in the normal hubs. Dongah Kim took on the task of looking into how local forecasts fared against state ones, to help us understand if local ones could really be more useful. The success of these local forecasts led our group to collaboratively start the Flu MetroCast Hub that currently provides local forecasts for about 200 jurisdictions. Congratulations to Dongah Kim and all of our collaborators!",
+    "tags": [
+      "preprint",
+      "forecasting",
+      "machine-learning",
+      "influenza"
+    ],
+    "links": [
+      {
+        "label": "Read the preprint",
+        "href": "https://europepmc.org/article/med/42326788"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/local-influenza-forecasts.png",
+        "alt": "Chart comparing local forecasts in orange and state forecasts in gray against observed influenza emergency department visit percentages in red across six health service areas."
+      }
+    ]
+  },
+  {
+    "date": "2026-06-05",
+    "title": "New preprint: evaluating collaborative variant proportion nowcasts",
+    "summary": "The first evaluation of the COVID-19 variant nowcast/forecast hub is now live!",
+    "details": "This is the summary of the first couple of years of the SARS-CoV-2 nowcast hub, which our group submitted nowcasts/forecasts of variant proportions weekly. The hub forced our group to develop new forecast models for different types of data, and ultimately our models did fairly well for most of the time periods, but issues within the model as the sequence count declined ultimately hurt the performance. We eventually improved on the model and will be ready for the next forecast challenge! Congratulations to all the coauthors but especially Isaac, Thomas, and Kaitlyn for pushing this one forward!",
+    "tags": [
+      "preprint",
+      "genomic-surveillance",
+      "forecasting",
+      "covid-19"
+    ],
+    "links": [
+      {
+        "label": "Read the preprint",
+        "href": "https://arxiv.org/abs/2606.07129"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/variant-nowcast-comparison.png",
+        "alt": "Nine panels compare observed and modeled SARS-CoV-2 variant proportions in California, Illinois, and Minnesota using the Hub baseline, LANL-CovTransformer, and UGA-multicast."
+      }
+    ]
+  },
+  {
+    "date": "2026-04-08",
+    "title": "New preprint: Evaluating COVID-19 vaccination strategies",
+    "summary": "Latest work from the COVID-19 scenario modeling hub six years into the pandemic.",
+    "details": "Results summarizing scenario projections from the COVID-19 SMH how the timing and coverage of COVID-19 vaccinations could still reduce the burden of COVID-19 even as we have left the acute phase of the pandemic. Congratulations to all of the coauthors!",
+    "tags": [
+      "preprint",
+      "scenario-modeling",
+      "vaccination",
+      "covid-19"
+    ],
+    "links": [
+      {
+        "label": "Read the preprint",
+        "href": "https://www.medrxiv.org/content/10.64898/2026.04.07.26349269v2"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/covid-19-vaccination-scenarios.png",
+        "alt": "Weekly COVID-19 hospitalization projections and cumulative totals for five vaccination scenarios. The scenario without a vaccine recommendation has the highest projected median cumulative hospitalizations."
+      }
+    ]
+  },
+  {
+    "date": "2025-11-26",
+    "title": "Published: connecting deep learning with disease dynamics",
+    "summary": "New deep learning forecasting approach published.",
+    "details": "Our latest study combines neural networks with disease-transmission equations, improving COVID-19 forecasts over several benchmarks in a California evaluation. Congratulations to our coauthors from UGA: Ying Qian, Kui Zhang, Eric Marty, Avranil Basu, Eamon B. O'Dea, Xianqiao Wang, Pejman Rohani, John M. Drake, and He Li",
+    "tags": [
+      "publication",
+      "machine-learning",
+      "forecasting",
+      "covid-19"
+    ],
+    "links": [
+      {
+        "label": "Read the published paper",
+        "href": "https://doi.org/10.1098/rsif.2025.0379"
+      }
+    ],
+    "images": [
+      {
+        "src": "../images/web/news/physics-informed-forecasting.png",
+        "alt": "Diagram of a neural network trained against observations and disease transmission equations, with a timeline showing how training data expand as one- to four-week forecasts are made."
+      }
+    ]
   },
   {
     "date": "2025-09",

@@ -7,7 +7,7 @@ Quarto source for <https://www.foxandtheflu.com>.
 Install Quarto, then run:
 
 ```bash
-quarto preview
+quarto preview --render all
 ```
 
 Or open `foxlabwebsite.Rproj` in RStudio and run:
@@ -50,7 +50,7 @@ The initial address is <https://sjfox.github.io/foxlabwebsite/>. The intended cu
 4. After DNS validation and certificate issuance, enable **Enforce HTTPS**.
 5. Verify both domain names and direct links to blog/profile pages.
 
-The root `CNAME` file records the intended domain. Sharing metadata currently uses the working GitHub address. After connecting the domain, update `website.site-url` in `_quarto.yml` and the base URLs in `assets/structured-data.html` and `llms.txt`. These files do not change public DNS or GitHub Pages settings on their own.
+The root `CNAME` file records the intended domain. Site URLs and sharing metadata are configured for `https://www.foxandtheflu.com`. These files do not change public DNS or GitHub Pages settings on their own.
 
 ## Checks
 
@@ -75,3 +75,21 @@ Edit `data/news.json`, then run `quarto render` or restart `quarto preview` to r
 Images can be a relative path string or an object with `src` and a descriptive `alt`. Paths are relative to the rendered `news/` page, for example `../images/web/news/sismid-2025.jpeg`. Link objects have `label` and an HTTP(S) `href`. Text is escaped as plain text to keep updates safe and predictable.
 
 The generated timeline remains readable without JavaScript. With JavaScript, visitors can search, filter topics, expand entries with the keyboard, and link directly to a specific update.
+
+## Pages held for later
+
+Lab Culture is preserved in `_drafts/culture.qmd`. It is outside the project render patterns and is not part of the website, search index, or navigation. To restore it, move it back to `culture.qmd` at the project root and add its navigation entry in `_quarto.yml`. Its image paths are retained for that root location.
+
+## Review draft blog posts
+
+Posts marked `draft: true` are excluded from normal publication builds. To read them with draft banners in an isolated local preview, run:
+
+```bash
+quarto preview --profile review --render all
+```
+
+The review profile renders to `.review/` and does not change publication settings. Remove `draft: true` from an individual post only when its text and figures are ready to publish.
+
+## Unfinished news updates
+
+Editable news stubs live in `_drafts/news.json`, outside the published data directory. The `review` profile includes them at the top of Lab News with a draft tag and a “Date to add” label for unknown dates. Default builds omit them entirely. See `_drafts/README.md` for photo examples and the steps for moving a finished update into `data/news.json`.

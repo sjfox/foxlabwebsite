@@ -53,8 +53,17 @@ external = set()
 for path in root.rglob("*.html"):
     if any(part in ("assets", "site_libs") for part in path.relative_to(root).parts):
         continue
+    html = path.read_text()
+    source = Path(__file__).resolve().parents[1] / path.relative_to(root).with_suffix(".qmd")
+    # Quarto emits an empty HTML shell for a draft in a normal publication build.
+    # Skip only that shell when its source explicitly declares draft: true.
+    if source.is_file():
+        front_matter = re.match(r"\A---\s*\n(.*?)\n---", source.read_text(), re.S)
+        if (front_matter and re.search(r"^draft:\s*true\s*$", front_matter[1], re.M)
+                and re.fullmatch(r"\s*<!DOCTYPE html>\s*<html\b[^>]*>\s*</html>\s*", html, re.I)):
+            continue
     page = Page()
-    page.feed(path.read_text())
+    page.feed(html)
     pages[path] = page
 if root / "index.html" not in pages:
     errors.append("Missing homepage")

@@ -19,7 +19,7 @@ body-class: profile-page
 Maya Salcedo is a PhD student in the Institute of Bioinformatics at the University of Georgia and a member of The Fox Lab. Research in the lab includes Bayesian infectious disease forecasting.
 
 ::: {.profile-links}
-[Email](mailto:Mariah.Salcedo@uga.edu)
+[Email](mailto:mariah.salcedo@uga.edu)
 [Back to the lab](../../people.qmd)
 :::
 :::
@@ -41,4 +41,4 @@ Maya joined lab colleagues and CDC collaborators to discuss international respir
 
 ## Get In Touch
 
-[Email Maya Salcedo](mailto:Mariah.Salcedo@uga.edu) · [Explore the lab’s research](../../research.qmd)
+[Email Maya Salcedo](mailto:mariah.salcedo@uga.edu) · [Explore the lab’s research](../../research.qmd)

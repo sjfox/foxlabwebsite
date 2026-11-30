@@ -1,14 +1,11 @@
 ---
 title: "New paper - Optimizing disease outbreak forecast ensembles"
-description: "A summary of the lab's work on ensemble size and collaborative outbreak forecasting."
 author: "The Fox Lab"
 date: "2024-10-28"
 categories:
   - Research Papers
   - Forecast Hubs
   - Ensemble Forecasting
-  - Respiratory Viruses
-  - COVID-19
 image: ../../images/web/publications/outbreak-ensemble-size-results.png
 image-alt: "Summary of ensemble size results."
 ---
@@ -19,7 +16,7 @@ The project grew out of conversations at the 2022 CSTE Forecasting Conference. C
 
 The team gathered forecasts from recent collaborative hubs, assembled random ensembles of different sizes, and scored their performance.
 
-![Summary of ensemble size results.](../../images/web/publications/outbreak-ensemble-size-results.png){fig-alt="Individual and ensemble outbreak forecasts, followed by relative forecast scores for five forecast targets. Average scores and their variability decrease as more models enter an ensemble, with diminishing gains." loading="lazy" decoding="async"}
+![Figure showing the key ensemble size results.](../../images/web/publications/outbreak-ensemble-size-results.png){fig-alt="Individual and ensemble outbreak forecasts, followed by relative forecast scores for five forecast targets. Average scores and their variability decrease as more models enter an ensemble, with diminishing gains." loading="lazy" decoding="async"}
 
 Three key patterns emerged:
 

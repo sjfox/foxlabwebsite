@@ -16,13 +16,13 @@ The Fox Lab has moved from the University of Georgia to Northern Arizona Univers
 
 Leaving UGA is bittersweet. Athens was home to wonderful colleagues, students, and collaborators. At the same time, the lab is excited to begin a new chapter at NAU, surrounded by an inspiring research community and the landscapes of northern Arizona.
 
-![The Fox Lab's move to Flagstaff.](../../images/web/blog/nau-move-1.jpeg){fig-alt="The Fox Lab's move to Flagstaff." loading="lazy" decoding="async"}
+![Views of the peaks from observatory mesa just west of town.](../../images/web/blog/nau-move-1.jpeg){fig-alt="Views of the peaks from observatory mesa just west of town." loading="lazy" decoding="async"}
 
-![Northern Arizona landscape.](../../images/web/blog/nau-move-2.jpg){fig-alt="Northern Arizona landscape." loading="lazy" decoding="async"}
+![Fall colors are awesome in the inner basin of the San Francisco peaks just north of town.](../../images/web/blog/nau-move-2.jpg){fig-alt="Fall colors are awesome in the inner basin of the San Francisco peaks just north of town." loading="lazy" decoding="async"}
 
-![Flagstaff, Arizona.](../../images/web/blog/nau-move-3.jpeg){fig-alt="Flagstaff, Arizona." loading="lazy" decoding="async"}
+![Louie the Lumberjack - the NAU mascot.](../../images/web/blog/nau-move-3.jpeg){fig-alt="Louie the Lumberjack - the NAU mascot." loading="lazy" decoding="async"}
 
-![A new chapter at NAU.](../../images/web/blog/nau-move-4.jpeg){fig-alt="A new chapter at NAU." loading="lazy" decoding="async"}
+![A horned lizard! Not uncommon to see while on the trails in town. Look at those colors!](../../images/web/blog/nau-move-4.jpeg){fig-alt="A horned lizard! Not uncommon to see while on the trails in town." loading="lazy" decoding="async"}
 
 At NAU, the lab is housed in the [School of Informatics, Computing, and Cyber Systems](https://nau.edu/school-of-informatics-computing-and-cyber-systems/) and connected with the [Center for Community Health and Engaged Research](https://legacy.nau.edu/cher/) and the [Pathogen and Microbiome Institute](https://in.nau.edu/pmi/).
 

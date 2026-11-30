@@ -23,7 +23,7 @@ if (is.na(quarto_bin) || !nzchar(quarto_bin)) {
 message("Using Quarto: ", quarto_bin)
 message("Starting preview. Press Esc/Ctrl+C in the R console to stop it.")
 
-status <- system2(quarto_bin, c("preview", ".", "--no-browser"))
+status <- system2(quarto_bin, c("preview", ".", "--render", "all", "--no-browser"))
 
 if (!identical(status, 0L)) {
   message("Quarto preview exited with status ", status, ". If the browser opened and the site worked, this may just mean the preview was stopped.")

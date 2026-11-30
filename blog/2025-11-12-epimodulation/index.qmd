@@ -1,21 +1,18 @@
 ---
 title: "New paper - Improving outbreak forecasts through model augmentation"
-description: "A plain-language overview of the lab's PNAS paper on epimodulation."
 author: "The Fox Lab"
 date: "2025-11-12"
 categories:
   - Research Papers
   - Forecasting Methods
-  - Model Augmentation
   - Respiratory Viruses
-  - COVID-19
 image: ../../images/web/publications/pnas-epimodulation-overview.png
 image-alt: "Overview of the epimodulation paper."
 ---
 
 The Fox Lab's latest forecasting work was published in *Proceedings of the National Academy of Sciences*: [Improving outbreak forecasts through model augmentation](https://www.pnas.org/doi/10.1073/pnas.2508575122).
 
-![Overview of the epimodulation paper.](../../images/web/publications/pnas-epimodulation-overview.png){fig-alt="PNAS article titled Improving outbreak forecasts through model augmentation, published October 24, 2025." loading="lazy" decoding="async"}
+![Screenshot of the article.](../../images/web/publications/pnas-epimodulation-overview.png){fig-alt="PNAS article titled Improving outbreak forecasts through model augmentation, published October 24, 2025." loading="lazy" decoding="async"}
 
 This project began during the COVID-19 pandemic, when collaborators noticed that many forecasting models tended to overshoot epidemic peaks. The team wanted a way to correct that behavior without replacing the underlying empirical forecast models.
 
@@ -36,6 +33,6 @@ We are excited to explore how this idea can be used in real-time forecasting sys
 Read the paper: [PNAS](https://www.pnas.org/doi/10.1073/pnas.2508575122)  
 Read the preprint: [arXiv](https://arxiv.org/abs/2506.16410)
 
-![Writing retreat in New Mexico.](../../images/web/blog/epimodulation-retreat-1.jpeg){fig-alt="Writing retreat in New Mexico." loading="lazy" decoding="async"}
+![Nefertiti helped us get all of the writing done.](../../images/web/blog/epimodulation-retreat-1.jpeg){fig-alt="Nefertiti at a writing retreat." loading="lazy" decoding="async"}
 
-![Nefertiti at a writing retreat.](../../images/web/blog/epimodulation-retreat-2.jpg){fig-alt="Nefertiti at a writing retreat." loading="lazy" decoding="async"}
+![It snowed during the retreat so we had to take some breaks to enjoy the mountains aroud Santa Fe.](../../images/web/blog/epimodulation-retreat-2.jpg){fig-alt="Snow during the writing retreat." loading="lazy" decoding="async"}

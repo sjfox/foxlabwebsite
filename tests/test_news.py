@@ -22,13 +22,62 @@ class NewsTests(unittest.TestCase):
         news.ROOT = self.original_root
         self.temp.cleanup()
 
-    def render(self, items):
+    def render(self, items, include_drafts=False):
         (news.ROOT / "data/news.json").write_text(json.dumps(items))
-        news.build()
+        news.build(include_drafts=include_drafts)
         return (news.ROOT / "news/_timeline.qmd").read_text()
 
     def entry(self, title, date="2025-01"):
         return dict(date=date, title=title, summary="A summary", details="Details", tags=["research"])
+
+    def drafts(self, items):
+        (news.ROOT / "_drafts").mkdir(exist_ok=True)
+        (news.ROOT / "_drafts/news.json").write_text(json.dumps(items))
+
+    def test_publication_never_reads_private_news_drafts(self):
+        self.drafts([{"title": "Private unfinished note"}])
+        output = self.render([self.entry("Finished update")])
+        self.assertIn('id="finished-update"', output)
+        self.assertNotIn("Private unfinished note", output)
+        self.assertNotIn('value="draft"', output)
+
+    def test_review_shows_undated_drafts_before_finished_news(self):
+        draft = self.entry("A draft", "")
+        self.drafts([draft])
+        output = self.render([self.entry("Finished update")], include_drafts=True)
+        self.assertLess(output.index('id="a-draft"'), output.index('id="finished-update"'))
+        self.assertIn("Date to add", output)
+        self.assertIn('value="draft"', output)
+        self.assertIn("1 unfinished update.", output)
+        self.assertNotIn('datetime=""', output)
+
+    def test_publication_requires_a_date_and_rejects_draft_entries(self):
+        with self.assertRaises(ValueError):
+            self.render([self.entry("Missing date", "")])
+        entry = self.entry("Still a draft")
+        entry["draft"] = True
+        with self.assertRaisesRegex(ValueError, "_drafts/news.json"):
+            self.render([entry])
+
+    def test_draft_blog_links_work_in_review_but_cannot_be_published(self):
+        blog = news.ROOT / "blog/companion"
+        blog.mkdir(parents=True)
+        (blog / "index.qmd").write_text("---\ntitle: Blog\ndraft: true\n---\n")
+        draft = self.entry("Submission", "")
+        draft["links"] = [{"label": "Blog draft", "href": "../blog/companion/"}]
+        self.drafts([draft])
+        output = self.render([self.entry("Finished update")], include_drafts=True)
+        self.assertIn('href="../blog/companion/"', output)
+        draft["date"] = "2026-01-01"
+        with self.assertRaisesRegex(ValueError, "linked blog draft"):
+            self.render([draft])
+
+    def test_local_links_cannot_execute_scripts_or_escape_the_project(self):
+        entry = self.entry("Unsafe link")
+        for href in ["javascript:alert(1)", "//example.com", "../../outside.html"]:
+            entry["links"] = [{"label": "Unsafe", "href": href}]
+            with self.assertRaises(ValueError):
+                self.render([entry])
 
     def test_new_json_entries_and_tags_appear_in_sorted_output(self):
         old = self.entry("An older update")

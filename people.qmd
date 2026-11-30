@@ -4,64 +4,74 @@ description: "Members of The Fox Lab."
 image: images/web/people/spencer-fox.jpeg
 ---
 
-The Fox Lab is a small, collaborative group of modelers, data scientists, epidemiologists, and public health thinkers.
-
-::: {.photo-slot .photo-slot-wide}
-![Photo placeholder: the people behind the models.](images/web/placeholders/team-in-context.svg){fig-alt="Photo placeholder for the people behind the models." loading="lazy" decoding="async"}
-
-::: {.photo-slot-caption}
-**The people behind the models**\
-Suggested photo: A relaxed group photo with current lab members, ideally in your shared workspace.
-:::
-:::
 
 ::: {.people-grid}
 ::: {.person}
 ![Dr. Spencer J. Fox](images/web/people/spencer-fox.jpeg){fig-alt="Dr. Spencer J. Fox" loading="lazy" decoding="async"}
 
-### [Dr. Spencer J. Fox](people/spencer-fox/index.qmd)
+### Dr. Spencer J. Fox
 Principal investigator · Assistant Professor  
 School of Informatics, Computing, and Cyber Systems  
 Northern Arizona University  
-[spencer.fox@nau.edu](mailto:spencer.fox@nau.edu)  
-[View profile](people/spencer-fox/index.qmd)
+[spencer.fox@nau.edu](mailto:spencer.fox@nau.edu)
 :::
 
 ::: {.person}
 ![Brynn Case](images/web/people/brynn-case.jpg){fig-alt="Brynn Case" loading="lazy" decoding="async"}
 
-### [Brynn Case](people/brynn-case/index.qmd)
-Postdoctoral Associate, Epidemiology & Biostatistics  
-[bcase@uga.edu](mailto:bcase@uga.edu)  
-[View profile](people/brynn-case/index.qmd)
+### Brynn Case
+Postdoctoral associate  
+School of Informatics, Computing, and Cyber Systems  
+Northern Arizona University  
+[Brynn.Case@nau.edu](mailto:Brynn.Case@nau.edu)
+:::
+
+::: {.person}
+![Nate Kornetzke](images/web/people/nate.jpg){fig-alt="Portrait of Nate Kornetzke" loading="lazy" decoding="async"}
+
+### Nate Kornetzke
+Postdoctoral associate  
+School of Informatics, Computing, and Cyber Systems  
+Northern Arizona University  
+[Nathaniel.Kornetzke@nau.edu](mailto:Nathaniel.Kornetzke@nau.edu)
 :::
 
 ::: {.person}
 ![Annalise Cramer](images/web/people/annalise-cramer.jpg){fig-alt="Annalise Cramer" loading="lazy" decoding="async"}
 
-### [Annalise Cramer](people/annalise-cramer/index.qmd)
+### Annalise Cramer
 PhD student, Epidemiology & Biostatistics  
-[Annalise.Cramer1@uga.edu](mailto:Annalise.Cramer1@uga.edu)  
-[View profile](people/annalise-cramer/index.qmd)
+University of Georgia  
+[annalise.cramer1@uga.edu](mailto:annalise.cramer1@uga.edu)
+:::
+
+::: {.person}
+![Ely Miller](images/web/people/ely.jpg){fig-alt="Portrait of Ely Miller" loading="lazy" decoding="async"}
+
+### Ely Miller
+PhD student, Biological Sciences  
+Northern Arizona University  
+[efm46@nau.edu](mailto:efm46@nau.edu)
 :::
 
 ::: {.person}
 ![Maya Salcedo](images/web/people/maya-salcedo.jpg){fig-alt="Maya Salcedo" loading="lazy" decoding="async"}
 
-### [Maya Salcedo](people/maya-salcedo/index.qmd)
+### Maya Salcedo
 PhD student, Institute of Bioinformatics  
-[Mariah.Salcedo@uga.edu](mailto:Mariah.Salcedo@uga.edu)  
-[View profile](people/maya-salcedo/index.qmd)
+University of Georgia  
+[mariah.salcedo@uga.edu](mailto:mariah.salcedo@uga.edu)
 :::
 
 ::: {.person}
-![New lab members](images/web/people/recruiting.gif){fig-alt="New lab members" loading="lazy" decoding="async"}
+![Kalyana Pabbisetty](images/web/people/kalyana.jpg){fig-alt="Portrait of Kalyana Pabbisetty" loading="lazy" decoding="async"}
 
-### New Lab Members
-Possibly you. We are especially excited to meet people who like data, disease dynamics, careful thinking, and projects that matter outside the lab.
-
-[Explore opportunities](opportunities.qmd)
+### Kalyana Pabbisetty
+Master’s student, Computer Science  
+Northern Arizona University  
+[kp2469@nau.edu](mailto:kp2469@nau.edu)
 :::
+
 :::
 
 ## Past Members
@@ -72,7 +82,7 @@ Possibly you. We are especially excited to meet people who like data, disease dy
 
 ### Ehsan Suez
 PhD alumnus, Institute of Bioinformatics  
-After graduation: [CDC Steven M. Teutsch Prevention Effectiveness Fellowship](https://www.cdc.gov/pef/php/about/index.html)
+Post lab: [CDC Steven M. Teutsch Prevention Effectiveness Fellowship](https://www.cdc.gov/pef/php/about/index.html)
 :::
 
 ::: {.person}
@@ -80,6 +90,15 @@ After graduation: [CDC Steven M. Teutsch Prevention Effectiveness Fellowship](ht
 
 ### Rajath Prabhakar
 Undergraduate Student, Statistics  
-After the lab: MPH student at Emory University
+Post lab: MPH student at Emory University
+:::
+:::
+
+
+::: {.photo-slot .photo-slot-natural}
+![The lab at Epidemics in San Diego.](images/web/people/lab-group-outdoors.jpg){fig-alt="Five lab members posing outdoors beneath palm trees at Epidemics in San Diego." loading="lazy" decoding="async"}
+
+::: {.photo-slot-caption}
+**The lab at Epidemics in San Diego**
 :::
 :::

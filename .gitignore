@@ -10,3 +10,4 @@ __pycache__/
 /images/*
 !/images/web/
 !/images/README.md
+/.review/

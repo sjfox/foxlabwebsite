@@ -4,7 +4,7 @@ description: "Contact The Fox Lab."
 image: images/web/general/algonquin-paddle.jpg
 ---
 
-Questions, ideas, half-formed collaborations, and "I think this might be a Fox Lab thing" messages are welcome. Reach out about research, opportunities, forecasting, modeling, or public health decision-support problems that could use a quantitative partner.
+What would you like to predict—or understand—about infectious disease dynamics? We welcome questions and collaborations spanning epidemiological theory, forecasting, risk assessment, statistics, machine learning, and AI. Reach out about a research idea, a dataset, a public health challenge, or opportunities to join the lab.
 
 ::: {.feature-grid}
 ::: {.feature}
@@ -22,17 +22,16 @@ Questions, ideas, half-formed collaborations, and "I think this might be a Fox L
 
 The Fox Lab is based in the [School of Informatics, Computing, and Cyber Systems](https://in.nau.edu/school-informatics-computing-cyber-systems/) at Northern Arizona University in Flagstaff, Arizona. Spencer J. Fox is an Assistant Professor in the school.
 
-::: {.photo-slot .photo-slot-compact}
-![Photo placeholder: find us in flagstaff.](images/web/placeholders/flagstaff-campus.svg){fig-alt="Photo placeholder for find us in flagstaff." loading="lazy" decoding="async"}
+::: {.photo-slot .photo-slot-natural}
+![](images/web/general/contact-forecasting-workshops.jpg){fig-alt="Left: three people stand by a forecasting workshop banner in Chennai, India. Right: two people stand beside the Argentine flag." loading="lazy" decoding="async"}
 
 ::: {.photo-slot-caption}
-**Find us in Flagstaff**\
-Suggested photo: Your building, a recognizable NAU campus landmark, or the view near the lab.
+Infectious disease forecasting workshops in Chennai, India (left), and Argentina (right).
 :::
 :::
 
-## Consulting And Advising
+## Consulting and Advising
 
-I occasionally consider consulting or technical advising related to outbreak forecasting, infectious disease modeling, forecast evaluation, and public health decision-support tools when the project is a good fit. If that is what you have in mind, send a short note about the question, timeline, available data, and intended audience.
+I occasionally consider consulting or technical advising related to statistics, machine learning, AI, outbreak forecasting, disease modeling, and public health decision-support tools when the project is a good fit. If that is what you have in mind, send a short note about the question, timeline, available data, and intended audience.
 
 ![A paddle trip through the Algonquin Highlands in Ontario, Canada.](images/web/general/algonquin-paddle.jpg){fig-alt="A paddle trip through the Algonquin Highlands in Ontario, Canada." loading="lazy" decoding="async"}

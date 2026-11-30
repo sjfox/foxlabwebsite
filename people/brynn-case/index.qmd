@@ -1,6 +1,6 @@
 ---
 title: "Brynn Case"
-description: "Brynn Case, postdoctoral associate, epidemiology & biostatistics, and member of The Fox Lab."
+description: "Brynn Case, postdoctoral associate in the School of Informatics, Computing, and Cyber Systems at Northern Arizona University and member of The Fox Lab."
 image: ../../images/web/people/brynn-case.jpg
 title-block-style: none
 body-class: profile-page
@@ -12,14 +12,14 @@ body-class: profile-page
 :::
 
 ::: {.profile-intro}
-<p class="profile-kicker">Postdoctoral Associate, Epidemiology & Biostatistics</p>
+<p class="profile-kicker">Postdoctoral associate · Northern Arizona University</p>
 
 # Brynn Case
 
-Brynn Case is a postdoctoral associate in Epidemiology & Biostatistics at the University of Georgia and a member of The Fox Lab. Research in the lab includes infectious disease forecasting and genomic surveillance.
+Brynn Case is a postdoctoral associate in the School of Informatics, Computing, and Cyber Systems at Northern Arizona University and a member of The Fox Lab. Research in the lab includes infectious disease forecasting and genomic surveillance.
 
 ::: {.profile-links}
-[Email](mailto:bcase@uga.edu)
+[Email](mailto:Brynn.Case@nau.edu)
 [Back to the lab](../../people.qmd)
 :::
 :::
@@ -41,4 +41,4 @@ Brynn presented research on optimal sample sizes for genomic surveillance, in co
 
 ## Get In Touch
 
-[Email Brynn Case](mailto:bcase@uga.edu) · [Explore the lab’s research](../../research.qmd)
+[Email Brynn Case](mailto:Brynn.Case@nau.edu) · [Explore the lab’s research](../../research.qmd)

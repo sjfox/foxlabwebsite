@@ -11,4 +11,4 @@ listing:
   image-lazy-loading: true
 ---
 
-Longer notes from the lab: paper explainers, research updates, moves, opportunities, and reflections.
+Ideas behind the predictions: paper explainers, questions about disease dynamics, and notes on what our models teach us. You’ll also find lab updates, opportunities, and reflections.

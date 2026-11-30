@@ -3,46 +3,49 @@ title: "Publications"
 description: "Selected publications from The Fox Lab."
 ---
 
-Our publications sit at the intersection of infectious disease dynamics, outbreak forecasting, public health decision-making, and the practical business of making models behave when data are incomplete. A full and continuously updated list is available on [Google Scholar](https://scholar.google.com/citations?user=qZ0DYksAAAAJ&hl=en&oi=ao).
+Our publications explore how to predict infectious disease dynamics and what prediction reveals about the mechanisms behind them. They connect epidemiological theory, statistical methods, forecast evaluation, and public health applications. A full and continuously updated list is available on [Google Scholar](https://scholar.google.com/citations?user=qZ0DYksAAAAJ&hl=en&oi=ao).
 
 ## Selected Papers
 
-::: {.feature-grid}
+::: {.feature-grid .selected-papers}
+::: {.feature}
+### A Hierarchical Model for Forecasting Seasonal Respiratory Epidemics Across Pathogens and Regions
+What makes respiratory epidemics predictable? Led jointly by Brynn Case and Maya Salcedo, this Communications Medicine paper introduces INFLAenza, a Bayesian hierarchical model that uses seasonal patterns and information shared across locations to forecast influenza, COVID-19, and RSV hospitalizations. Testing those patterns through prediction helps reveal which features of disease dynamics matter most.
+
+[Paper](https://doi.org/10.1038/s43856-026-01950-7) · [Blog post](blog/2026-10-15-inflaenza/)
+:::
+
 ::: {.feature}
 ### Improving Outbreak Forecasts Through Model Augmentation
-This PNAS paper introduces epimodulation, a way to improve empirical outbreak forecasts by adding epidemiological dynamics after forecasts are generated. It tackles a very practical forecasting problem: models often get weird right when epidemics get interesting.
+Can adding epidemic structure improve predictions from empirical models? This PNAS paper introduces epimodulation, a framework for augmenting forecasts with epidemiological dynamics and testing the predictive value of that structure.
 
 [Paper](https://doi.org/10.1073/pnas.2508575122) · [Blog post](blog/2025-11-12-epimodulation/)
 :::
 
 ::: {.feature}
 ### Optimizing Disease Outbreak Forecast Ensembles
-This Emerging Infectious Diseases paper asks a practical question for forecast hubs: how many models are needed to build a strong ensemble? The answer helps clarify participation targets, baseline comparisons, and design principles for collaborative forecasting systems.
+How much predictive information comes from combining models? This Emerging Infectious Diseases paper examines the relationship between ensemble size and forecast performance, helping clarify when additional models improve prediction.
 
 [Paper](https://doi.org/10.3201/eid3009.240026) · [Blog post](blog/2024-10-28-ensemble-size/)
 :::
 
-::: {.feature}
-### Annual Hospitalizations For COVID-19, Influenza, And RSV
-This work compares the burden of three major respiratory viruses in the United States during 2023-2024. It connects infectious disease modeling to the healthcare planning questions that motivate much of the lab's forecasting work.
-
-[Paper](https://doi.org/10.3201/eid3103.240594)
 :::
 
-::: {.feature}
-### FluSight Forecast Evaluation
-This collaborative evaluation of FluSight forecasts helped define and assess a new target for laboratory-confirmed influenza hospitalizations, a key step for improving operational respiratory virus forecasting.
+## Presenting Our Research
 
-[Paper](https://doi.org/10.1038/s41467-024-50601-9)
+::: {.research-photo-gallery}
+::: {.research-photo-series}
+![](images/web/publications/epidemics-10-foundation-models.jpg){fig-alt="A presenter gestures toward a poster titled Adapting a Foundation Model for Infectious Disease Forecasting at Epidemics 10." loading="lazy" decoding="async"}
+
+![](images/web/publications/epidemics-10-paraguay-forecasting.jpg){fig-alt="A presenter stands beside a poster about real-time forecasting of severe acute respiratory infections in Paraguay at Epidemics 10." loading="lazy" decoding="async"}
+
+![](images/web/publications/epidemics-10-scenario-forecasting.jpg){fig-alt="A presenter stands beside a poster titled Harnessing Scenario Projections for Short-term Infectious Disease Forecasting at Epidemics 10." loading="lazy" decoding="async"}
+
+![](images/web/publications/epidemics-10-pandemic-risk.jpg){fig-alt="A presenter discusses maps and results with an attendee at a poster about spatial risk assessment for hypothetical H5N1 or H7N9 pandemics in the United States at Epidemics 10." loading="lazy" decoding="async"}
 :::
-:::
 
-::: {.photo-slot .photo-slot-compact}
-![Photo placeholder: sharing our work.](images/web/placeholders/sharing-research.svg){fig-alt="Photo placeholder for sharing our work." loading="lazy" decoding="async"}
-
-::: {.photo-slot-caption}
-**Sharing our work**\
-Suggested photo: A lab member presenting a poster or giving a conference talk.
+::: {.research-photo-caption}
+Sharing ideas and discussing new results at Epidemics 10 in San Diego.
 :::
 :::
 
@@ -53,35 +56,79 @@ Suggested photo: A lab member presenting a poster or giving a conference talk.
 ## 2026
 
 ::: {.publication}
-Suez E and Fox SJ. Basic baseline model design choices can substantially influence performance in collaborative forecast hubs. *medRxiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.64898/2026.03.18.26348748) · [Code](https://github.com/Ehsan-suez/baseline-work)
+Case BKM\*, Salcedo MV\*, and Fox SJ. A hierarchical model for forecasting seasonal respiratory epidemics across pathogens and regions. *Communications Medicine*. [Paper](https://doi.org/10.1038/s43856-026-01950-7) · [Blog post](blog/2026-10-15-inflaenza/)
+:::
+
+::: {.publication}
+Davis JT, Kaur G, Hines A, et al. Multi-season evaluation and analysis of categorical trend forecasts of influenza hospital admissions in the United States. *medRxiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.64898/2026.08.31.26361843)
+:::
+
+::: {.publication}
+Fiandrino S, Paolotti D, Bay C, et al. Adaptive multi-model ensembles for improved epidemic projections and decision support. *medRxiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.64898/2026.06.26.26356648)
+:::
+
+::: {.publication}
+Kim D, Pasco R, Johnson K, Fox SJ, Reich NG, and Meyers LA. Local influenza forecasts outperform state-level forecasts in the United States. *Proceedings of the National Academy of Sciences*. [Paper](https://doi.org/10.1073/pnas.2616357123)
+:::
+
+::: {.publication}
+MacArthur I, Robacker T, Case B, Fox SJ, Morris DH, Ray EL, et al. Collaborative estimation and evaluation of SARS-CoV-2 variant nowcasting in the United States. *arXiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.48550/arXiv.2606.07129)
+:::
+
+::: {.publication}
+Nande A, Larsen SL, Turtle J, et al. Changing COVID-19 vaccine eligibility could reshape disease burden for all. *medRxiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.64898/2026.04.27.26351870)
+:::
+
+::: {.publication}
+Nande A, Larsen SL, Turtle J, et al. Assessing the impact of timing and coverage of United States COVID-19 vaccination campaigns: a multi-model approach. *medRxiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.64898/2026.04.07.26349269)
+:::
+
+::: {.publication}
+Goyal S, Kim C, Abbas K, Handel A, and Fox SJ. A review of educational resources for teaching and learning infectious disease modeling. *EdArXiv*. Preprint, not peer reviewed. [Preprint](https://osf.io/ukqwv_v1) · [Blog post](blog/2026-10-15-learning-disease-modeling/)
+:::
+
+::: {.publication}
+Suez E and Fox SJ. Basic baseline model design choices can substantially influence performance in collaborative forecast hubs. *medRxiv*. Preprint, not peer reviewed. [Preprint](https://doi.org/10.64898/2026.03.18.26348748) · [Code](https://github.com/Ehsan-suez/baseline-work) · [Blog post](blog/2026-10-15-forecast-baselines/)
 :::
 
 ## 2025
 
 ::: {.publication}
-Gibson GC\*, Fox SJ\*, Javan E, Ptak SE, Ibrahim OM, Lachmann M, and Meyers LA. Improving outbreak forecasts through model augmentation. *Proceedings of the National Academy of Sciences*. [https://doi.org/10.1073/pnas.2508575122](https://doi.org/10.1073/pnas.2508575122)
+Qian Y, Zhang K, Marty E, Basu A, O’Dea EB, Wang X, Fox SJ, Rohani P, Drake JM, and Li H. Physics-informed deep learning for infectious disease forecasting. *Journal of the Royal Society Interface*. [Paper](https://doi.org/10.1098/rsif.2025.0379)
 :::
 
 ::: {.publication}
-Winter AK and Fox SJ. Measles is resurging in the Americas and the world is watching. *Nature Reviews Microbiology*. [https://doi.org/10.1038/s41579-025-01198-3](https://doi.org/10.1038/s41579-025-01198-3)
+Bi K, Bandekar SR, Bouchnita A, Cramer A, Fox SJ, Borchering RK, Biggerstaff M, and Meyers LA. Estimated impact of 2022–2023 influenza vaccines on annual hospital burden in the United States. *Proceedings of the National Academy of Sciences*. [Paper](https://doi.org/10.1073/pnas.2505175122)
 :::
 
 ::: {.publication}
-Lyu L, Veytsel G, Stott G, Fox SJ, Dailey C, Damodaran L, Fujimoto K, Brown P, Sealy R, Brown A, Alabady M, and Bahl J. Characterizing spatial epidemiology in a heterogeneous transmission landscape using the spatial transmission count statistic. *Communications Medicine*. [https://doi.org/10.1038/s43856-025-00888-6](https://doi.org/10.1038/s43856-025-00888-6)
+Gibson GC\*, Fox SJ\*, Javan E, Ptak SE, Ibrahim OM, Lachmann M, and Meyers LA. Improving outbreak forecasts through model augmentation. *Proceedings of the National Academy of Sciences*. [https://doi.org/10.1073/pnas.2508575122](https://doi.org/10.1073/pnas.2508575122) · [Blog post](blog/2025-11-12-epimodulation/)
 :::
 
 ::: {.publication}
-Bi K, Bandekar SR, Bouchnita A, Fox SJ, and Meyers LA. Annual hospitalizations for COVID-19, influenza, and respiratory syncytial virus, United States, 2023-2024. *Emerging Infectious Diseases*. [https://doi.org/10.3201/eid3103.240594](https://doi.org/10.3201/eid3103.240594)
+Loo SL\*, Jung S\*, Contamin L, et al. Scenario projections of COVID-19 burden in the US, 2024-2025. *JAMA Network Open*. [Paper](https://doi.org/10.1001/jamanetworkopen.2025.32469)
 :::
 
 ::: {.publication}
-Bouchnita A, Bandekar SR, Bi K, Rouhani BD, Fox SJ, and Garcia JA. The interplay between evolutionary and immunological dynamics regulates virus variant emergence and competition. *Mathematical Modelling of Natural Phenomena*. [https://doi.org/10.1051/mmnp/2025006](https://doi.org/10.1051/mmnp/2025006)
+Winter AK and Fox SJ. Measles is resurging in the Americas and the world is watching. *Nature Reviews Microbiology*. [https://doi.org/10.1038/s41579-025-01198-3](https://doi.org/10.1038/s41579-025-01198-3) · [Blog post](blog/2026-10-15-measles-resurgence/)
+:::
+
+::: {.publication}
+Lyu L, Veytsel G, Stott G, Fox S, Dailey C, Damodaran L, Fujimoto K, Brown P, Sealy R, Brown A, Alabady M, and Bahl J. Characterizing spatial epidemiology in a heterogeneous transmission landscape using the spatial transmission count statistic. *Communications Medicine*. [https://doi.org/10.1038/s43856-025-00888-6](https://doi.org/10.1038/s43856-025-00888-6)
+:::
+
+::: {.publication}
+Bi K, Bandekar SR, Bouchnita A, Fox SJ, and Meyers LA. Annual hospitalizations for COVID-19, influenza, and respiratory syncytial virus, United States, 2023-2024. *Emerging Infectious Diseases*. [https://doi.org/10.3201/eid3103.240594](https://doi.org/10.3201/eid3103.240594) · [Funding correction](https://doi.org/10.3201/eid3105.c23105)
+:::
+
+::: {.publication}
+Bouchnita A, Bandekar SR, Bi K, Djafari Rouhani B, Fox SJ, and Garcia JA. The interplay between evolutionary and immunological dynamics regulates virus variant emergence and competition. *Mathematical Modelling of Natural Phenomena*. [https://doi.org/10.1051/mmnp/2025006](https://doi.org/10.1051/mmnp/2025006)
 :::
 
 ## 2024
 
 ::: {.publication}
-Fox SJ, Kim M, Meyers LA, Reich NG, and Ray EL. Optimizing disease outbreak forecast ensembles. *Emerging Infectious Diseases*. [https://doi.org/10.3201/eid3009.240026](https://doi.org/10.3201/eid3009.240026)
+Fox SJ, Kim M, Meyers LA, Reich NG, and Ray EL. Optimizing disease outbreak forecast ensembles. *Emerging Infectious Diseases*. [https://doi.org/10.3201/eid3009.240026](https://doi.org/10.3201/eid3009.240026) · [Blog post](blog/2024-10-28-ensemble-size/)
 :::
 
 ::: {.publication}

@@ -1,0 +1,46 @@
+---
+title: "New preprint: Sorting through infectious disease modeling training materials"
+description: "Our group helped map 180 infectious disease modeing learning resources to summarize some of the best ones for students and identify areas where more resources are needed."
+author: "The Fox Lab"
+date: "2026-09-28"
+draft: false
+categories:
+  - Research Papers
+  - Teaching And Learning
+  - Infectious Disease Modeling
+image: ../../images/web/publications/modeling-education/resources-by-year.png
+image-alt: "Stacked bars showing the years and types of 180 resources for learning infectious disease modeling."
+---
+
+Learning infectious disease modeling often starts with a practical challenge. Which textbook, course, or software package should you use? Well, unfortunately it depends on your background and experiences, so there is not really a one-size-fits-all approach.
+
+**Salil Goyal** led our [review of teaching and learning resources](https://osf.io/ukqwv_v1) that attempts to provide guidance to future learners on this topic and was recently submitted to the Epidemics Training special issue. Working with Chaelin Kim, Kaja Abbas, Andreas Handel, and Spencer, he mapped available materials, their prerequisites, and gaps in support for learners. 
+
+## Mapping 180 Resources
+
+We identified **180 different resources**, including 40 textbooks, 30 courses, 49 software resources, 41 journal articles, and 20 other materials. Mapping the release dats of those resources, you can tell that there was a small uptick after the 2009 pandemic and a large uptick following the 2020 COVID-19 pandemic (See figure). For each resource, we assessed the content, strengths, and required epidemiological and quantitative background, so that trainees can easily identify resources that would be a good fit for them.
+
+
+![The learning landscape has grown, particularly since the COVID-19 pandemic.](../../images/web/publications/modeling-education/resources-by-year.png){fig-alt="Stacked bars from 1992 to 2025 show the resources included in the review, grouped by courses, papers, software, textbooks, and other materials. The largest bar is in 2021, with substantial numbers also in 2024 and 2025." loading="lazy" decoding="async"}
+
+## Choosing a starting point for learning
+
+Across the main categories (i.e. textbooks, courses, software, journal articles, and other materials), we tried to highlight 5 that were recommended based on the specific goal and background experience that a trainee might have (See tables in the manuscript). For example, we highlighted the classical textbook *Modeling Infectious Diseases in Humans and Animals* by Keeling and Rohani, suggesting it offered broad and technically detailed coverage of infectious disease modeling and was likely most useful for those with moderate quantitative preparation who wanted a deeper and more comprehensive understanding of the field.
+
+
+## Identifying gaps in materials
+
+We found a few gaps in the currently available training materials:
+
+1. There was space between introductory conceptual material and skills needed to carry out research-quality modeling. Learners benefit from guided projects that cover the full process of choosing assumptions, implementing a model, working with imperfect data, evaluating uncertainty, and explaining results.
+2. There were almost no materials we found that provided a public health and epidemiological background specifically to those with a quantitative background. 
+3. Most software packages and tools were build by researchers for researchers, and this presents a problem for people who want to use infectious disease models in their work but don't have sufficient programming experience such as many public health practitioners. Given that gap we suggested the creation of more no- or low-code software tools that could be used by such an audience
+
+
+## Conclusion
+We hope that this review will serve as a helpful resource to anyone who is hoping to start in the field or upskill in specific areas and look forward to getting reviews back and having it officially published.
+
+## Explore The Review
+
+Read the [EdArXiv preprint](https://osf.io/ukqwv_v1) for recommended starting points and supporting resource tables.
+

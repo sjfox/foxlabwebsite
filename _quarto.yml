@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: docs
-  pre-render: python3 scripts/build_news.py
+  pre-render:
+    - python3 scripts/sync_people_photos.py
+    - python3 scripts/build_news.py
   render:
     - "*.qmd"
     - "blog/**/*.qmd"
@@ -15,9 +17,9 @@ project:
 
 website:
   title: "The Fox Lab"
-  site-url: "https://sjfox.github.io/foxlabwebsite"
-  description: "Outbreak forecasting and infectious disease modeling at Northern Arizona University."
-  image: https://sjfox.github.io/foxlabwebsite/images/web/home/grand-canyon.jpeg
+  site-url: "https://www.foxandtheflu.com"
+  description: "Predicting infectious disease dynamics and testing epidemiological theory through forecasting, statistics, and machine learning at Northern Arizona University."
+  image: https://www.foxandtheflu.com/images/web/home/grand-canyon.jpeg
   open-graph: true
   twitter-card:
     card-style: summary_large_image
@@ -34,8 +36,6 @@ website:
         href: research.qmd
       - text: "People"
         href: people.qmd
-      - text: "Lab Culture"
-        href: culture.qmd
       - text: "Publications"
         href: publications.qmd
       - text: "Lab News"

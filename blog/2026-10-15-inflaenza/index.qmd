@@ -1,0 +1,60 @@
+---
+title: "New paper: a generic model for forecasting seasonal respiratory viruses"
+description: "This paper introduces the INFLAenza model, which is the labs latest and best performing forecast model from the past few years."
+author: "The Fox Lab"
+date: "2026-10-15"
+draft: false
+categories:
+  - Research Papers
+  - Infectious Disease Dynamics
+  - Forecasting Methods
+  - Bayesian Statistics
+  - Respiratory Viruses
+image: ../../images/web/publications/inflaenza/figure-3-forecast-performance.jpg
+image-alt: "Forecasts of COVID-19, influenza, and RSV hospital admissions alongside maps of performance compared with a simple baseline."
+---
+
+## Motivation
+For this paper **Brynn Case (post-doc) and Maya Salcedo (PhD student)**, wanted to test the performance of a model that was built to forecast seasonal respiratory disease from first principles. The idea was based on the growing number of forecast hubs in the U.S. and around the world and our desire to try and participate in as many of them as we could, but without necessarily having the time to build bespoke models for each. As such, they built a model that captured the three most salient features of seasonal respiratory viruses:
+
+1. That they happen roughly the same point in time of the year (i.e. they're seasonal)
+2. That regions that are closer to one another are likely to have more similar dynamics to one another
+3. That when we have a smaller or larger epidemic than average, it is likely to be smaller or larger than average for all regions
+
+With those principles and some impressive statistical modeling, the **INFLAenza** model was born! You can get all of the details in the newly released paper: [A hierarchical model for forecasting seasonal respiratory epidemics across pathogens and regions](https://doi.org/10.1038/s43856-026-01950-7) available in *Communications Medicine*.
+
+## One framework to produce solid forecasts for three diseases
+
+Brynn and Maya tested one- to four-week-ahead forecasts retrospectively across two respiratory seasons for RSV, COVID-19, and influenza. 
+
+Compared with a simple flatline baseline forecast, the model improved the forecast score by approximately:
+
+| Virus | Improvement over the baseline |
+| --- | ---: |
+| COVID-19 | 42% |
+| Influenza | 44% |
+| RSV | 41% |
+
+The score is the **weighted interval score**, which evaluates both the forecast and its uncertainty. It penalizes intervals that miss the outcome and intervals that are unnecessarily broad. These are reductions in that score relative to the baseline, rather than percentages of hospitalizations correctly predicted.
+
+![The 1-4 week ahead forecasts are visualized at the national level for each of the diseases alongside the state and territory-specific summary performance.](../../images/web/publications/inflaenza/figure-3-forecast-performance.jpg){fig-alt="Three rows show retrospective national hospital-admission forecasts for COVID-19, influenza, and RSV, with observations as black dots and forecast intervals as colored bands. State maps show relative weighted interval scores, with values below one indicating improvement over the baseline. Most evaluated locations improve; influenza in Puerto Rico and RSV in Georgia do not." loading="lazy" decoding="async"}
+
+
+If you're familiar with our work, you know that we believe real-time performance is ultimately what matters for assessing model performance. With that in mind, we also included results from several years of real-time forecasts. These results highlight INFLAenza's strong performance, including ranking as the top individual model in the 2023–2024 and 2025–2026 CDC FluSight challenges, the top individual model in the COVID-19 Forecast Hub, and the top model overall for the FluSight ED target during the 2025–2026 season. A great track record that we are still trying to beat with our newest models (more to come on that later)!
+
+
+## Forecasts aren't everything!
+
+The cool thing about this model was that we could actually learn about the disease dynamics from the estimated parameters and relationships from the model. For example, the seasonal component of the model highlighted the bimodal nature of COVID-19 epidemic dynamics and the shared timing of respiratory disease peak timing.
+
+![Interpretable outputs from the underlying model structure highlighting the seasonal effect, short-term main effect, and regional effect across the three diseases](../../images/web/publications/inflaenza/figure-4-disease-patterns.png){fig-alt="Figure 4 shows estimated seasonal effects for COVID-19, influenza, and RSV, short-term changes through time, and location effects with credible intervals. Influenza and RSV have sharper winter seasonality; COVID-19 has a smaller late-summer rise as well. The location panels show variation in estimated hospitalization burden across states." loading="lazy" decoding="async"}
+
+One of the more interesting outcomes was from looking at the regional effect estimated from the model. For COVID-19 and influenza, we were able to identify regional differences that were shared like that Southern states tended to have higher burden rates than those in the Northeast or West. There are a lot of possible mechanistic explanations for this trend (see the discussion), but it was cool that a forecast model was able to pull out that information as a side effect.
+
+
+## Related links
+
+- [Paper in Communications Medicine](https://doi.org/10.1038/s43856-026-01950-7)
+- [Model and analysis code](https://github.com/brendandaisy/inla-forecasting-paper)
+- [Archived code, data, and results](https://doi.org/10.5281/zenodo.21828871)
+
